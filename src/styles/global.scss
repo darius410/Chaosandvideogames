@@ -1271,3 +1271,11 @@ html[data-theme="dark"] .hero-cta:active {
   text-decoration-thickness: 1px;
   text-underline-offset: 0.14em;
 }
+
+.blogPostContent .airframe-hud-images {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  margin: 1.4rem 0 0.7rem;
+}
