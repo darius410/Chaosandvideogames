@@ -78,5 +78,9 @@ Airframe Ultra is a bold throwback to chaotic split-screen gaming sessions with 
 
 ## My Personal Grade
 
-> ### **Final Score: B-**
-> **The Verdict:** A bold, physics-driven hoverbike combat racer with tremendous mechanical depth and 90s charm, held back slightly by punishing vehicle breakdowns and a steep early learning curve.
+<div class="final-score-block">
+  <p class="final-score-label">Final Score</p>
+  <p class="final-score-grade">B-</p>
+</div>
+
+<p class="final-score-verdict"><strong>The Verdict:</strong> A bold, physics-driven hoverbike combat racer with tremendous mechanical depth and 90s charm, held back slightly by punishing vehicle breakdowns and a steep early learning curve.</p>

@@ -1279,3 +1279,28 @@ html[data-theme="dark"] .hero-cta:active {
   height: auto;
   margin: 1.4rem 0 0.7rem;
 }
+
+.blogPostContent .final-score-block {
+  margin: 2rem 0 1rem;
+  text-align: center;
+}
+
+.blogPostContent .final-score-label {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: clamp(1.05rem, 2.4vw, 1.35rem);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.blogPostContent .final-score-grade {
+  margin: 0.15rem 0 0;
+  font-family: "ArcadeClassic", sans-serif;
+  font-size: clamp(4.5rem, 16vw, 8.5rem);
+  line-height: 0.92;
+  letter-spacing: 0.02em;
+}
+
+.blogPostContent .final-score-verdict {
+  margin-top: 0.75rem;
+}
