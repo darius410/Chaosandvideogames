@@ -56,10 +56,10 @@ Speaking of boosting: it is not an infinite resource, and for good reason. Knowi
 > Above is a screenshot of the bike’s health being around 34% with two free boost resources and about 7% player health.
 
 <img class="airframe-hud-images" src="/img/airframe-hud-2.png" alt="Airframe Ultra HUD showing 48% bike health, 55% player health, and five free boosts" />
-> Next we have a screenshot with 48% bike health, 55% player health, and a total of five free boosts. The +2 at the bottom left indicates more boosts can be acquired other than the three you start off with.
+Next we have a screenshot with 48% bike health, 55% player health, and a total of five free boosts. The +2 at the bottom left indicates more boosts can be acquired other than the three you start off with.
 
 <img class="airframe-hud-images" src="/img/airframe-hud-3.png" alt="Airframe Ultra HUD showing 17% bike health, 69% player health, and one boost resource" />
-> Lastly, we have a screenshot of the game with 17% bike health, 69% player health, and only one boost resource. Paying attention to these values matters somewhat as your bike will potentially explode or malfunction if you don’t take the race seriously (or too seriously, in some cases).
+Lastly, we have a screenshot of the game with 17% bike health, 69% player health, and only one boost resource. Paying attention to these values matters somewhat as your bike will potentially explode or malfunction if you don’t take the race seriously (or too seriously, in some cases).
 
 Because there’s no slipstream or drafting mechanic where you tuck behind a rival to slingshot past them, boosting isn’t just a “go faster on straightaways” button. In Airframe Ultra, boosting is really meant to do two things:
 
@@ -75,3 +75,8 @@ I don’t have a counterpoint to this one, as it is honestly the only mechanic t
 ## Conclusion
 
 Airframe Ultra is a bold throwback to chaotic split-screen gaming sessions with friends, anchored by a physics engine that rewards patience and mastery over button-mashing. Its harsh collision damage and steep learning curve won’t appeal to players looking for effortless arcade drifting. Steam reviews at the time are positive, with only a few small gripes from players. However, as Videocult continues rolling out quality-of-life updates, new resources, and bug fixes, all of those rough edges become part of what makes mastering the bike so rewarding.
+
+## My Personal Grade
+
+> ### **Final Score: B-**
+> **The Verdict:** A bold, physics-driven hoverbike combat racer with tremendous mechanical depth and 90s charm, held back slightly by punishing vehicle breakdowns and a steep early learning curve.
